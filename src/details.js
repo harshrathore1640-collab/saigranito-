@@ -1,3 +1,9 @@
+const craftPhotos = import.meta.glob("../craftsmanship-*.webp", { eager: true, import: "default" });
+const craftGallery = (photos, fallback) => {
+  const available = photos.map(([n, caption]) => [craftPhotos[`../craftsmanship-${n}.webp`], caption]).filter(([src]) => src);
+  return available.length >= 2 ? available : fallback;
+};
+
 export const detailData = {
   mastery: {
     title: "MASTERY",
@@ -5,7 +11,7 @@ export const detailData = {
     heading: "From raw stone to refined excellence.",
     text: "Every exceptional slab is shaped through skilled craftsmanship, advanced machinery and meticulous attention to detail. Surface preparation, reinforcement, precision grinding and polishing help reveal the natural beauty of stone. From careful handling to the final finish, each stage contributes to the character and quality of the surface.",
     facts: [["Surface preparation","Careful preparation and reinforcement of the slab."],["Precision machinery","Grinding and polishing refine the natural surface."],["Final finish","Skilled attention to texture, edges and detail."]],
-    images: [
+    images: craftGallery([[3,"Slab reinforcement"],[4,"Careful surface preparation"],[5,"Precision placement"],[6,"Skilled craftsmanship"]], [
       [
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
         "Architectural precision",
@@ -18,7 +24,7 @@ export const detailData = {
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
         "Finishing with intention",
       ],
-    ],
+    ]),
     video: "mastery.mp4",
   },
   stone: {
@@ -53,7 +59,7 @@ export const detailData = {
     heading: "The art of the perfect finish.",
     text: "Art begins where nature meets craftsmanship. Through careful surface refinement, skilled hand-finishing and precision polishing, the natural textures, colours and intricate patterns of every slab are brought to life. Each finishing step helps transform raw material into a distinctive architectural surface.",
     facts: [["Natural character","Reveal the individual pattern of each slab."],["Hand finishing","Refine the surface with careful craftsmanship."],["Surface expression","Bring texture, colour and detail together."]],
-    images: [
+    images: craftGallery([[1,"Precision edge finishing"],[2,"Surface grinding and refinement"],[5,"Preparing the natural surface"],[6,"Craftsmanship in every detail"]], [
       [
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
         "Sculptural form and proportion",
@@ -66,7 +72,7 @@ export const detailData = {
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
         "Quiet luxury in detail",
       ],
-    ],
+    ]),
     video: "art.mp4",
   },
   material: {
