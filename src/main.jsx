@@ -10,10 +10,10 @@ import heroPoster from "../hero-poster.jpg";
 const about = { title: "About Us", video: "about-us.mp4" };
 
 const videos = import.meta.glob(
-  "../{about-web,about-us,two,three,four,five,mastery,stone,art}.mp4",
+  "../{about-web,about-us,two,three,four,five,mastery,stone,art,six}.mp4",
   { eager: true, import: "default" },
 );
-const fallbackVideos = { "mastery.mp4": "two.mp4", "stone.mp4": "three.mp4", "art.mp4": "four.mp4" };
+const fallbackVideos = { "mastery.mp4": "two.mp4", "stone.mp4": "three.mp4", "art.mp4": "four.mp4", "six.mp4": "two.mp4" };
 const videoUrl = (name) => videos["../" + name] || videos["../" + fallbackVideos[name]];
 const titles = {
   material: (
