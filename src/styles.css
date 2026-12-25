@@ -471,8 +471,8 @@ footer {
     gap: 7px;
   }
   .slide {
-    min-height: 86svh;
-    height: 86svh;
+    min-height: 100svh;
+    height: 100svh;
   }
   .hero {
     min-height: 100svh;
@@ -970,4 +970,50 @@ footer {
   .detail-contact h3 {
     font-size: 26px;
   }
+}
+
+/* Full-screen homepage panels and responsive content alignment */
+main > .slide:not(.hero) {
+  height: 100vh;
+  min-height: 100vh;
+  height: 100svh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+main > .slide:not(.hero) .centered {
+  position: relative;
+  inset: auto;
+  width: min(900px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 76px 0 24px;
+  transform: translateY(16px);
+}
+main > .slide:not(.hero) .centered.in { transform: translateY(0); }
+main > .slide:not(.hero) .media { object-position: center; }
+@media (max-width: 700px) {
+  main > .slide:not(.hero) {
+    height: 100dvh;
+    min-height: 100svh;
+  }
+  main > .slide:not(.hero) .centered {
+    width: calc(100% - 32px);
+    padding: 62px 0 20px;
+  }
+  main > .slide:not(.hero) .slide-title {
+    font-size: clamp(34px, 11vw, 76px);
+    line-height: 1;
+    overflow-wrap: break-word;
+  }
+  main > .slide:not(.hero) .slide-title.small {
+    font-size: clamp(30px, 9vw, 60px);
+  }
+  main > .slide:not(.hero) .media { animation: none; transform: none; }
+  main > .slide:not(.hero) .view-link { min-height: 48px; margin-top: 24px; }
+  .panel-nav { max-height: calc(100dvh - 120px); overflow-y: auto; gap: 10px; }
+  .panel-nav a { font-size: clamp(26px, 8vw, 42px); }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  main > .slide:not(.hero) .slide-title { font-size: clamp(28px, 8vh, 52px); }
+  main > .slide:not(.hero) .view-link { margin-top: 12px; }
 }
