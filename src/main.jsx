@@ -5,6 +5,7 @@ import DetailView from "./DetailView";
 import Footer from "./Footer";
 import "./styles.css";
 import About from "./About";
+import heroPoster from "../hero-poster.jpg";
 
 const about = { title: "About Us", video: "about-us.mp4" };
 
@@ -208,7 +209,7 @@ function App() {
             loop
             playsInline
             src={videoUrl("about-web.mp4")}
-            poster="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90"
+            poster={heroPoster}
           />
           <div className="veil" />
           <div className="hero-center">
