@@ -236,7 +236,7 @@ function App() {
         close={closeDetail}
       >
         {detail === about && (
-          <About video={videoUrl(about.video)} close={closeDetail} />
+          <About close={closeDetail} />
         )}
       </DetailView>
       <Footer />

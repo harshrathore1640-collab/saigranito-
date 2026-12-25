@@ -1,5 +1,6 @@
 ﻿import { sections, headline, closing } from "./aboutContent.json";
 import "./about.css";
+import factory from "../about-factory.png";
 
 function Timeline({ items }) {
   return (
@@ -18,11 +19,11 @@ function Timeline({ items }) {
   );
 }
 
-export default function About({ video, close }) {
+export default function About({ close }) {
   return (
     <article className="about">
       <header className="detail-hero">
-        <video src={video} muted autoPlay loop playsInline aria-hidden="true" />
+        <img src={factory} alt="Front view of the Sai Granito India factory" />
         <div className="detail-hero-copy">
           <div className="detail-kicker">{sections[0].label}</div>
           <h2>{sections[0].title}</h2>
