@@ -23,7 +23,7 @@ export const detailData = {
         "Finishing with intention",
       ],
     ],
-    video: "two.mp4",
+    video: "mastery.mp4",
   },
   stone: {
     title: "STONE",
@@ -49,7 +49,7 @@ export const detailData = {
         "Surface, tone and texture",
       ],
     ],
-    video: "three.mp4",
+    video: "stone.mp4",
   },
   art: {
     title: "ART",
@@ -75,7 +75,7 @@ export const detailData = {
         "Quiet luxury in detail",
       ],
     ],
-    video: "four.mp4",
+    video: "art.mp4",
   },
   material: {
     title: "MATERIAL ALCHEMISTS",
