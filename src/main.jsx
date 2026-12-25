@@ -6,10 +6,10 @@ import Footer from "./Footer";
 import "./styles.css";
 import About from "./About";
 
-const about = { title: "About Us", video: "two.mp4" };
+const about = { title: "About Us", video: "about-us.mp4" };
 
 const videos = import.meta.glob(
-  "../{about-web,two,three,four,five}.mp4",
+  "../{about-web,about-us,two,three,four,five}.mp4",
   { eager: true, import: "default" },
 );
 const videoUrl = (name) => videos["../" + name];
@@ -222,7 +222,7 @@ function App() {
         </section>
         <Slide
           id="about-us"
-          data={{ title: "ABOUT US", video: "four.mp4" }}
+          data={{ title: "ABOUT US", video: about.video }}
           target="about"
         />
         {Object.entries(detailData).map(([id, data]) => (
