@@ -1,4 +1,4 @@
-﻿import { useRef, useState } from "react";
+﻿import { useEffect, useRef, useState } from "react";
 
 const number = (value) => String(value).padStart(2, "0");
 
@@ -60,11 +60,35 @@ function Gallery({ images, title }) {
   );
 }
 
+function DetailHeroVideo({ src }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !src) return;
+    el.muted = true;
+    el.defaultMuted = true;
+    const play = () => el.play()?.catch(() => {});
+    el.addEventListener("canplay", play);
+    const frame = requestAnimationFrame(play);
+    return () => {
+      cancelAnimationFrame(frame);
+      el.removeEventListener("canplay", play);
+      el.pause();
+    };
+  }, [src]);
+  return <video ref={ref} autoPlay muted loop playsInline preload="auto" src={src} />;
+}
+
 export default function DetailView({ data, video, close, children }) {
+  const view = useRef(null);
+  useEffect(() => {
+    if (data && view.current) view.current.scrollTop = 0;
+  }, [data]);
   return (
     <div
       className={data ? "detail-view open" : "detail-view"}
       id="detailView"
+      ref={view}
       aria-hidden={!data}
       inert={!data}
     >
@@ -80,7 +104,7 @@ export default function DetailView({ data, video, close, children }) {
         (data && (
           <div key={data.title} id="detailMount">
             <section className="detail-hero">
-              <video autoPlay muted loop playsInline src={video} />
+              <DetailHeroVideo key={video} src={video} />
               <div className="detail-hero-copy">
                 <div className="detail-kicker">{data.kicker}</div>
                 <h2>{data.title}</h2>
