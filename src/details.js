@@ -101,7 +101,7 @@ export const detailData = {
         "Texture, depth and finish",
       ],
     ],
-    video: "five.mp4",
+    video: "mastery.mp4",
   },
   legacy: {
     title: "A LIVING LEGACY",
@@ -127,7 +127,7 @@ export const detailData = {
         "Built to stand the test of time",
       ],
     ],
-    video: "two.mp4",
+    video: "six.mp4",
   },
   collections: {
     title: "THE COLLECTIONS",
@@ -153,7 +153,7 @@ export const detailData = {
         "Explore tones and finishes",
       ],
     ],
-    video: "three.mp4",
+    video: "stone.mp4",
   },
   craft: {
     title: "BEYOND THE SURFACE",
@@ -179,6 +179,6 @@ export const detailData = {
         "Technology meets design",
       ],
     ],
-    video: "four.mp4",
+    video: "art.mp4",
   },
 };
