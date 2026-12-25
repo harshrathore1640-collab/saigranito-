@@ -2,13 +2,9 @@ export const detailData = {
   mastery: {
     title: "MASTERY",
     kicker: "The Sai Granito approach",
-    heading: "The discipline behind every surface.",
-    text: "Since 1982, Sai Granito India has grown from a clear vision into a name shaped by experience, material understanding and a commitment to refinement. Our approach brings together careful selection, modern processing and an enduring respect for the natural character of stone.",
-    facts: [
-      ["Selection", "Material considered for its character and suitability."],
-      ["Precision", "Finishing guided by care and consistency."],
-      ["Experience", "A legacy shaped over decades."],
-    ],
+    heading: "From raw stone to refined excellence.",
+    text: "Every exceptional slab is shaped through skilled craftsmanship, advanced machinery and meticulous attention to detail. Surface preparation, reinforcement, precision grinding and polishing help reveal the natural beauty of stone. From careful handling to the final finish, each stage contributes to the character and quality of the surface.",
+    facts: [["Surface preparation","Careful preparation and reinforcement of the slab."],["Precision machinery","Grinding and polishing refine the natural surface."],["Final finish","Skilled attention to texture, edges and detail."]],
     images: [
       [
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
@@ -54,13 +50,9 @@ export const detailData = {
   art: {
     title: "ART",
     kicker: "Stone as a creative medium",
-    heading: "Where material becomes expression.",
-    text: "Stone is more than a building material: it is a medium for designers, architects and craftspeople. Veining, texture, light and proportion come together to create spaces that feel individual and enduring. From a dramatic feature wall to a quiet architectural detail, the material can become part of the story.",
-    facts: [
-      ["Natural character", "Every slab has its own visual language."],
-      ["Design expression", "A considered role for stone in a space."],
-      ["Craft & detail", "The finish completes the composition."],
-    ],
+    heading: "The art of the perfect finish.",
+    text: "Art begins where nature meets craftsmanship. Through careful surface refinement, skilled hand-finishing and precision polishing, the natural textures, colours and intricate patterns of every slab are brought to life. Each finishing step helps transform raw material into a distinctive architectural surface.",
+    facts: [["Natural character","Reveal the individual pattern of each slab."],["Hand finishing","Refine the surface with careful craftsmanship."],["Surface expression","Bring texture, colour and detail together."]],
     images: [
       [
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
